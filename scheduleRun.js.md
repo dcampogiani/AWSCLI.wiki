@@ -1,1 +1,1 @@
-![UML Diagram of scheduleRun.js](http://i.imgur.com/zgiyUVp.png)
+[UML Diagram of scheduleRun](http://imgur.com/zgiyUVp)
