@@ -1,1 +1,1 @@
-[UML Diagram of scheduleRun](http://imgur.com/zgiyUVp)
+[UML Diagram of scheduleRun](http://i.imgur.com/zgiyUVp.png)
